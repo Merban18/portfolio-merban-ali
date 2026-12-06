@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="820" viewBox="0 0 1440 820" role="img" aria-labelledby="title desc">
+<title id="title">PartnerFlow AI dashboard concept</title><desc id="desc">A dark SaaS dashboard showing enquiry metrics, an enquiry review queue, and the connected automation workflow.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset=".58" stop-color="#10243a"/><stop offset="1" stop-color="#102e39"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5de4bd"/><stop offset="1" stop-color="#78aaff"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1a3045"/><stop offset="1" stop-color="#13283b"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity=".25"/></filter>
+</defs>
+<rect width="1440" height="820" rx="30" fill="url(#bg)"/>
+<circle cx="1210" cy="60" r="270" fill="#5de4bd" opacity=".055"/><circle cx="150" cy="760" r="240" fill="#7d8cff" opacity=".06"/>
+<rect x="28" y="28" width="1384" height="764" rx="24" fill="#0b1928" stroke="#426076" stroke-opacity=".48"/>
+<rect x="28" y="28" width="1384" height="76" rx="24" fill="#0e2031"/><path d="M28 104H1412" stroke="#345066" opacity=".6"/>
+<rect x="60" y="49" width="34" height="34" rx="10" fill="url(#accent)"/><path d="M69 66h16M77 58v16" stroke="#092033" stroke-width="3" stroke-linecap="round"/>
+<text x="108" y="72" fill="#f1f7fb" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="1.5">PARTNERFLOW <tspan fill="#5de4bd">AI</tspan></text>
+<text x="1175" y="70" fill="#83a5b7" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.8">WORKFLOW OVERVIEW</text>
+<circle cx="1147" cy="65" r="5" fill="#5de4bd"/>
+<rect x="52" y="128" width="250" height="636" rx="18" fill="#102337" stroke="#2a455b"/>
+<text x="82" y="177" fill="#7694a8" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">WORKSPACE</text>
+<rect x="68" y="199" width="218" height="50" rx="11" fill="#1b3a4b"/><rect x="68" y="199" width="4" height="50" rx="2" fill="#5de4bd"/>
+<text x="96" y="230" fill="#e8f5f7" font-family="Arial,sans-serif" font-size="16" font-weight="700">Overview</text>
+<text x="96" y="292" fill="#9bb0c0" font-family="Arial,sans-serif" font-size="15">Enquiries</text><text x="96" y="354" fill="#9bb0c0" font-family="Arial,sans-serif" font-size="15">Review queue</text><text x="96" y="416" fill="#9bb0c0" font-family="Arial,sans-serif" font-size="15">Workflow</text><text x="96" y="478" fill="#9bb0c0" font-family="Arial,sans-serif" font-size="15">Settings</text>
+<g fill="#5de4bd"><rect x="78" y="276" width="6" height="6" rx="2"/><rect x="78" y="338" width="6" height="6" rx="2"/><rect x="78" y="400" width="6" height="6" rx="2"/><rect x="78" y="462" width="6" height="6" rx="2"/></g>
+<text x="340" y="165" fill="#f0f6fa" font-family="Arial,sans-serif" font-size="30" font-weight="700">Enquiry overview</text>
+<text x="340" y="195" fill="#8ea8b9" font-family="Arial,sans-serif" font-size="15">A clearer view of incoming partnership requests</text>
+<rect x="1155" y="142" width="220" height="42" rx="21" fill="#173a3b" stroke="#3c8e7d"/><circle cx="1180" cy="163" r="5" fill="#5de4bd"/><text x="1196" y="168" fill="#a5f3d8" font-family="Arial,sans-serif" font-size="13" font-weight="700">HUMAN REVIEW ENABLED</text>
+<g filter="url(#shadow)">
+ <rect x="340" y="225" width="318" height="132" rx="16" fill="url(#panel)" stroke="#345268"/>
+ <rect x="680" y="225" width="318" height="132" rx="16" fill="url(#panel)" stroke="#345268"/>
+ <rect x="1020" y="225" width="355" height="132" rx="16" fill="url(#panel)" stroke="#345268"/>
+</g>
+<g font-family="Arial,sans-serif"><text x="370" y="266" fill="#9bb2c2" font-size="15">Total enquiries</text><text x="370" y="326" fill="#f4f8fb" font-size="42" font-weight="700">128</text><text x="710" y="266" fill="#9bb2c2" font-size="15">Needs review</text><text x="710" y="326" fill="#f4f8fb" font-size="42" font-weight="700">18</text><text x="1050" y="266" fill="#9bb2c2" font-size="15">High priority</text><text x="1050" y="326" fill="#5de4bd" font-size="42" font-weight="700">06</text></g>
+<rect x="340" y="383" width="1035" height="220" rx="16" fill="#12283b" stroke="#345268"/>
+<text x="370" y="424" fill="#f0f6fa" font-family="Arial,sans-serif" font-size="19" font-weight="700">Recent enquiries</text>
+<text x="370" y="465" fill="#7f9bad" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">COMPANY</text><text x="850" y="465" fill="#7f9bad" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">AI PRIORITY</text><text x="1085" y="465" fill="#7f9bad" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">REVIEW STATUS</text>
+<path d="M370 481H1345M370 531H1345M370 581H1345" stroke="#2a4357"/>
+<g font-family="Arial,sans-serif" font-size="15"><text x="370" y="514" fill="#e5eef4">Northstar Labs</text><text x="370" y="564" fill="#e5eef4">TrendForge</text><text x="370" y="614" fill="#e5eef4">BrightPath</text></g>
+<rect x="850" y="494" width="76" height="25" rx="12" fill="#573d32"/><text x="868" y="511" fill="#ffc28f" font-family="Arial,sans-serif" font-size="12">High</text><rect x="850" y="544" width="88" height="25" rx="12" fill="#51482e"/><text x="866" y="561" fill="#f3d58d" font-family="Arial,sans-serif" font-size="12">Medium</text><rect x="850" y="594" width="65" height="25" rx="12" fill="#244b4a"/><text x="868" y="611" fill="#91e7ce" font-family="Arial,sans-serif" font-size="12">Low</text>
+<g font-family="Arial,sans-serif" font-size="12"><rect x="1085" y="494" width="94" height="25" rx="12" fill="#263e55"/><text x="1104" y="511" fill="#b5c9d8">Pending</text><rect x="1085" y="544" width="86" height="25" rx="12" fill="#3b3c58"/><text x="1105" y="561" fill="#c9c4ff">Review</text><rect x="1085" y="594" width="94" height="25" rx="12" fill="#263e55"/><text x="1104" y="611" fill="#b5c9d8">Pending</text></g>
+<text x="340" y="652" fill="#f0f6fa" font-family="Arial,sans-serif" font-size="17" font-weight="700">Automation flow</text>
+<g font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+ <rect x="340" y="676" width="180" height="58" rx="12" fill="#18374a" stroke="#47758a"/><text x="430" y="711" fill="#dff7f0">FORM SUBMISSION</text>
+ <path d="M522 705H570" stroke="#5de4bd" stroke-width="2"/><path d="m562 698 8 7-8 7" fill="none" stroke="#5de4bd" stroke-width="2"/>
+ <rect x="578" y="676" width="180" height="58" rx="12" fill="#18374a" stroke="#47758a"/><text x="668" y="711" fill="#dff7f0">OLLAMA AI</text>
+ <path d="M760 705H808" stroke="#5de4bd" stroke-width="2"/><path d="m800 698 8 7-8 7" fill="none" stroke="#5de4bd" stroke-width="2"/>
+ <rect x="816" y="676" width="180" height="58" rx="12" fill="#18374a" stroke="#47758a"/><text x="906" y="711" fill="#dff7f0">GOOGLE SHEETS</text>
+ <path d="M998 705H1046" stroke="#5de4bd" stroke-width="2"/><path d="m1038 698 8 7-8 7" fill="none" stroke="#5de4bd" stroke-width="2"/>
+ <rect x="1054" y="676" width="150" height="58" rx="12" fill="#18374a" stroke="#47758a"/><text x="1129" y="711" fill="#dff7f0">EMAIL</text>
+ <path d="M1206 705H1230" stroke="#5de4bd" stroke-width="2"/><path d="m1222 698 8 7-8 7" fill="none" stroke="#5de4bd" stroke-width="2"/>
+ <rect x="1238" y="676" width="137" height="58" rx="12" fill="#19453e" stroke="#5de4bd"/><text x="1306" y="711" fill="#a9f4dc">HUMAN</text>
+</g>
+</svg>
