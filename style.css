@@ -648,3 +648,26 @@ body:after{
 .hr-dashboard .dash-side i{background:linear-gradient(135deg,#55518b,#9d8dff)}
 .hr-dashboard .dash-table em{color:#b9adff}
 @media(max-width:600px){.dashboard-preview{padding:12px;min-height:220px}.dash-layout{grid-template-columns:26px 1fr;padding:8px;gap:7px}.dash-stats{gap:4px}.dash-stats div{padding:6px}.dash-table{padding:5px}.dash-table div,.dash-table p{font-size:7px}}
+
+
+/* PartnerFlow AI dashboard: use the full portfolio-card width. */
+.partnerflow-image{
+  width:100%;
+  height:clamp(340px,42vw,520px);
+  padding:14px!important;
+  background:linear-gradient(145deg,#07111f,#10243a 58%,#102e39)!important;
+}
+.partnerflow-image img{
+  display:block;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  object-fit:contain!important;
+  object-position:center;
+  border-radius:12px;
+}
+@media(max-width:600px){
+  .partnerflow-image{height:clamp(230px,66vw,340px);padding:8px!important}
+  .partnerflow-image img{border-radius:8px}
+}
